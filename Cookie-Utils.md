@@ -7,7 +7,7 @@ Utilities for use anywhere in a webpage for manipulating, getting the value of, 
 > getcookie(name);
 
 
-### Function 
+### Function Descriptions:
 > **getcookie(name);**    
 
 > The getcookie function gets the value of the cookie specified in the only arguement. It does this by getting all of the
