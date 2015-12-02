@@ -6,5 +6,6 @@ $(document).ready(function() {
 	animationHover("Element", "rubberBand");  
 	exitAnimate("Element", "zoomOutLeft");  
 	animationClick("Element", "Flash");`  
-});  
+});
+`  
 > test
