@@ -1,5 +1,6 @@
 #Animation Utils
 A useful selection of jquery functions to be used in the $("document").ready. Useful for onclick or onhover animate.css usage, including making elements of your page vanish after the animation.
+#### To get the functions visit '[This Link](https://github.com/gforcedev/tgr-utils/blob/master/js/animateutils.js)'
 
 ### Example Usage:  
 > $(document).ready(function() {  
