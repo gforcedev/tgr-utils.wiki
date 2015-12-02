@@ -3,7 +3,7 @@ A useful selection of jquery functions to be used in the $("document").ready. Us
 
 > Example Usage:
 > $(document).ready(function() {  
->	animationHover("Element", "rubberBand");  
->	exitAnimate("Element", "zoomOutLeft");  
->	animationClick("Element", "Flash");`  
+>    animationHover("Element", "rubberBand");  
+>    exitAnimate("Element", "zoomOutLeft");  
+>    animationClick("Element", "Flash");`  
 > });
