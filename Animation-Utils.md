@@ -1,2 +1,4 @@
 #Animation Utils
-It is utils for animation
+A useful selection of jquery functions to be used in the $("document").ready. Useful for onclick or onhover animate.css usage, including making elements of your page vanish after the animation.
+
+`Example`
