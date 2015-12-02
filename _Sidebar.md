@@ -1,3 +1,3 @@
 ##[JS](https://github.com/gforcedev/tgr-utils/wiki/JS)
-###animation utilities
-###cookie utilities
+###[Animation Utilitys](https://github.com/gforcedev/tgr-utils/wiki/animation-utils)
+###[Cookie Utilitys] (https://github.com/gforcedev/tgr-utils/wiki/cookie-utils)
