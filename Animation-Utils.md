@@ -14,12 +14,12 @@ A useful selection of jquery functions to be used in the $("document").ready. Us
 > For the argument 'Element 'use the elements class prefixed with a .(dot)!  
 > For the argument animation use an animate.css animation!  
 > 
-> **animationHover(Element*, Animate.css animation)**  
+> **animationHover(Element, Animate.css animation)**  
 > This runs the animation on mouse hover!  
 > For the argument 'Element 'use the elements class prefixed with a .(dot)!  
 > For the argument animation use an animate.css animation!  
 > 
-> **animationExit(Element*, Animate.css animation)**  
+> **animationExit(Element, Animate.css animation)**  
 > This runs the animation on click like animation click!  
 > After the animation is done the element hides itself!  
 > This can be used with exit animations to hide the element instead of it reappearing  
