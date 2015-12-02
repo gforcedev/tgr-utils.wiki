@@ -8,4 +8,9 @@ A useful selection of jquery functions to be used in the $("document").ready. Us
 >    animationClick("Element", "Flash");`  
 > });
 
-### Function 
+### Function Descriptions:  
+> **animationClick(Element, Animate.css animation)**  
+> animationHover(Element*, Animate.css animation,  
+
+
+*use the elements class prefixed with a .
