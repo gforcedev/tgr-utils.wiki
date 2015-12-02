@@ -10,7 +10,11 @@ A useful selection of jquery functions to be used in the $("document").ready. Us
 
 ### Function Descriptions:  
 > **animationClick(Element, Animate.css animation)**  
-> animationHover(Element*, Animate.css animation,  
-
-
-*use the elements class prefixed with a .
+> This runs the animation on click!  
+> For the argument 'Element 'use the elements class prefixed with a .(dot)!  
+> For the argument animation use an animate.css animation!  
+> 
+> **animationHover(Element*, Animate.css animation)**  
+> This runs the animation on mouse hover!  
+> For the argument 'Element 'use the elements class prefixed with a .(dot)!  
+> For the argument animation use an animate.css animation!  
