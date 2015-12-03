@@ -13,3 +13,8 @@ Utilities for use anywhere in a webpage for manipulating, getting the value of, 
 > The getcookie function gets the value of the cookie specified in the only arguement. It does this by getting all of the
 > cookies, splitting the string at the semicolons, and then using string.substring to give you the correct return value. 
 > THIS FUNCTION WILL ALWAYS RETURN A STRING WHICH YOU CAN CONVERT.
+
+> **deleteCookie(name);**    
+
+> The deleteCookie function gets the specified cookie in the argument name  and sets its expires date to a date in the past!    
+> The cookie is deleted instead of setting it to zero meaning this is better than our previous function!
