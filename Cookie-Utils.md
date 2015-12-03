@@ -4,7 +4,8 @@
 Utilities for use anywhere in a webpage for manipulating, getting the value of, and generally using cookies.
 
 ### Example Usage:  
-> getcookie(name);
+> getcookie("username");   
+> deleteCookie("email");
 
 
 ### Function Descriptions:
